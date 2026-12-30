@@ -1,0 +1,41 @@
+{
+  "run_id": "20261218T173155Z-14a36d",
+  "timestamp_utc": "2026-12-18T17:33:31.670884+00:00",
+  "replication_factor": 1,
+  "consistency": "QUORUM",
+  "concurrency": 100,
+  "operations_per_phase": 5000,
+  "results": [
+    {
+      "phase": "PUT",
+      "requests": 5000,
+      "successes": 5000,
+      "failures": 0,
+      "wall_seconds": 49.244,
+      "throughput_req_s": 101.54,
+      "avg_latency_ms": 977.82,
+      "p50_latency_ms": 874.35,
+      "p95_latency_ms": 1674.97,
+      "p99_latency_ms": 2038.94,
+      "status_codes": {
+        "200": 5000
+      }
+    },
+    {
+      "phase": "GET",
+      "requests": 5000,
+      "successes": 5000,
+      "failures": 0,
+      "wall_seconds": 47.162,
+      "throughput_req_s": 106.02,
+      "avg_latency_ms": 934.47,
+      "p50_latency_ms": 794.75,
+      "p95_latency_ms": 1749.54,
+      "p99_latency_ms": 3962.98,
+      "status_codes": {
+        "200": 5000
+      },
+      "value_mismatches": 0
+    }
+  ]
+}

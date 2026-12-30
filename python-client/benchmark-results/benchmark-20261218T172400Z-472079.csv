@@ -1,0 +1,6 @@
+phase,requests,successes,failures,wall_seconds,throughput_req_s,avg_latency_ms,p50_latency_ms,p95_latency_ms,p99_latency_ms,value_mismatches,status_codes
+PUT,1000,1000,0,7.395,135.22,717.85,615.56,1572.37,1966.81,,"{""200"": 1000}"
+GET,1000,1000,0,8.855,112.93,856.67,649.46,2777.02,2944.9,0,"{""200"": 1000}"
+failure_put_node3_down,200,200,0,1.709,117.02,633.86,625.12,951.56,999.96,,"{""200"": 200}"
+failure_get_node3_down,200,200,0,1.484,134.79,605.09,604.05,823.24,860.84,0,"{""200"": 200}"
+recovery_read_repair,200,200,0,2.969,67.36,1179.15,1236.58,1692.45,1794.44,,"{""200"": 200}"

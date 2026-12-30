@@ -1,0 +1,87 @@
+{
+  "run_id": "20261218T172528Z-e45ac2",
+  "timestamp_utc": "2026-12-18T17:25:53.725426+00:00",
+  "replication_factor": 3,
+  "consistency": "QUORUM",
+  "concurrency": 100,
+  "operations_per_phase": 1000,
+  "results": [
+    {
+      "phase": "PUT",
+      "requests": 1000,
+      "successes": 1000,
+      "failures": 0,
+      "wall_seconds": 10.206,
+      "throughput_req_s": 97.98,
+      "avg_latency_ms": 985.61,
+      "p50_latency_ms": 923.04,
+      "p95_latency_ms": 1766.65,
+      "p99_latency_ms": 2079.53,
+      "status_codes": {
+        "200": 1000
+      }
+    },
+    {
+      "phase": "GET",
+      "requests": 1000,
+      "successes": 1000,
+      "failures": 0,
+      "wall_seconds": 8.424,
+      "throughput_req_s": 118.71,
+      "avg_latency_ms": 811.68,
+      "p50_latency_ms": 821.0,
+      "p95_latency_ms": 1216.23,
+      "p99_latency_ms": 1467.86,
+      "status_codes": {
+        "200": 1000
+      },
+      "value_mismatches": 0
+    },
+    {
+      "phase": "failure_put_node3_down",
+      "requests": 200,
+      "successes": 200,
+      "failures": 0,
+      "wall_seconds": 1.315,
+      "throughput_req_s": 152.04,
+      "avg_latency_ms": 548.18,
+      "p50_latency_ms": 553.61,
+      "p95_latency_ms": 814.78,
+      "p99_latency_ms": 915.2,
+      "status_codes": {
+        "200": 200
+      }
+    },
+    {
+      "phase": "failure_get_node3_down",
+      "requests": 200,
+      "successes": 200,
+      "failures": 0,
+      "wall_seconds": 1.911,
+      "throughput_req_s": 104.65,
+      "avg_latency_ms": 781.71,
+      "p50_latency_ms": 841.55,
+      "p95_latency_ms": 1385.96,
+      "p99_latency_ms": 1453.66,
+      "status_codes": {
+        "200": 200
+      },
+      "value_mismatches": 0
+    },
+    {
+      "phase": "recovery_read_repair",
+      "requests": 200,
+      "successes": 200,
+      "failures": 0,
+      "wall_seconds": 2.357,
+      "throughput_req_s": 84.85,
+      "avg_latency_ms": 1051.91,
+      "p50_latency_ms": 939.7,
+      "p95_latency_ms": 1699.32,
+      "p99_latency_ms": 1793.7,
+      "status_codes": {
+        "200": 200
+      }
+    }
+  ]
+}

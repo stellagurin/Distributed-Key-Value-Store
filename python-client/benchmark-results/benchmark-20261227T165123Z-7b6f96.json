@@ -1,0 +1,41 @@
+{
+  "run_id": "20261227T165123Z-7b6f96",
+  "timestamp_utc": "2026-12-27T16:52:04.760256+00:00",
+  "replication_factor": 1,
+  "consistency": "ONE",
+  "concurrency": 50,
+  "operations_per_phase": 10000,
+  "results": [
+    {
+      "phase": "PUT",
+      "requests": 10000,
+      "successes": 10000,
+      "failures": 0,
+      "wall_seconds": 16.91,
+      "throughput_req_s": 591.37,
+      "avg_latency_ms": 83.86,
+      "p50_latency_ms": 83.88,
+      "p95_latency_ms": 125.02,
+      "p99_latency_ms": 133.67,
+      "status_codes": {
+        "200": 10000
+      }
+    },
+    {
+      "phase": "GET",
+      "requests": 10000,
+      "successes": 10000,
+      "failures": 0,
+      "wall_seconds": 24.354,
+      "throughput_req_s": 410.61,
+      "avg_latency_ms": 121.03,
+      "p50_latency_ms": 125.43,
+      "p95_latency_ms": 137.18,
+      "p99_latency_ms": 174.66,
+      "status_codes": {
+        "200": 10000
+      },
+      "value_mismatches": 0
+    }
+  ]
+}

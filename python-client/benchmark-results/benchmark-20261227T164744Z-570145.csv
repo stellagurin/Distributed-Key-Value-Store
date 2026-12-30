@@ -1,0 +1,3 @@
+phase,requests,successes,failures,wall_seconds,throughput_req_s,avg_latency_ms,p50_latency_ms,p95_latency_ms,p99_latency_ms,value_mismatches,status_codes
+PUT,10000,10000,0,5.38,1858.57,513.96,494.32,800.61,986.77,,"{""200"": 10000}"
+GET,10000,10000,0,6.912,1446.79,651.74,640.09,890.61,979.15,0,"{""200"": 10000}"

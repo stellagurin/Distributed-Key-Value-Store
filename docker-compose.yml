@@ -1,0 +1,31 @@
+services:
+  node-1:
+    build: .
+    environment: &cluster
+      NODE_ID: node-1
+      PORT: 8080
+      NODES: http://node-1:8080,http://node-2:8080,http://node-3:8080
+      REPLICATION_FACTOR: ${REPLICATION_FACTOR:-3}
+      CONSISTENCY: ${CONSISTENCY:-QUORUM}
+      HTTP_THREADS: ${HTTP_THREADS:-256}
+      DATA_FILE: /data/store.tsv
+    volumes: [node1-data:/data]
+    ports: ["8084:8080"]
+  node-2:
+    build: .
+    environment:
+      <<: *cluster
+      NODE_ID: node-2
+    volumes: [node2-data:/data]
+    ports: ["8085:8080"]
+  node-3:
+    build: .
+    environment:
+      <<: *cluster
+      NODE_ID: node-3
+    volumes: [node3-data:/data]
+    ports: ["8086:8080"]
+volumes:
+  node1-data:
+  node2-data:
+  node3-data:
