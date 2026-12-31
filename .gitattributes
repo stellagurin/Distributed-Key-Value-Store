@@ -1,3 +1,5 @@
-# Auto detect text files and perform LF normalization
+# Normalize line endings
 * text=auto
-*.html linguist-documentation=false
+
+# Exclude the dashboard HTML from GitHub language statistics
+java-server/src/main/resources/index.html linguist-documentation
