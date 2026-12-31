@@ -63,6 +63,46 @@ The replication factor determines how many nodes are selected to store a record.
 
 For a three-node cluster, a replication factor of 3 stores records across all three selected replicas.
 
+## Demo
+
+The following screenshots demonstrate the running distributed key-value store, its dashboard, record operations, architecture, and testing results.
+
+### Cluster Dashboard
+
+![Cluster Dashboard](screenshots/cluster-dashboard.png)
+
+The web dashboard provides an overview of the three-node cluster, including node health, replication factor, consistency policy, and the current state of the application.
+
+### Key-Value Operations
+
+![JSON Key-Value Operations](screenshots/json-kv-store.png)
+
+Demonstrates interacting with the REST API through the dashboard by submitting JSON key-value records and viewing operation responses.
+
+### Stored Records
+
+![Stored Records](screenshots/records.png)
+
+Displays the records tracked during the dashboard session, including their keys, values, versions, and available actions. This demonstrates the application's record management interface.
+
+### Built-in Capabilities
+
+![Built-in Capabilities](screenshots/capabilities.png)
+
+Highlights the distributed system's core capabilities, including consistent hashing, replication, consistency policies, persistent storage, read repair, and performance benchmarking.
+
+### Testing and Benchmark Results
+
+![Testing and Benchmark Results](screenshots/test-results.png)
+
+Shows the project's testing and benchmark output. The benchmark evaluates PUT and GET operations under concurrent workloads and reports request success, throughput, latency, and failures.
+
+### System Architecture
+
+![Distributed Key-Value Store Architecture](screenshots/diagram.png)
+
+Illustrates the distributed architecture, showing how client requests are processed by Java server nodes, routed through the consistent hash ring, and replicated across the cluster.
+
 ## Technology Stack
 
 | Component | Technology |
