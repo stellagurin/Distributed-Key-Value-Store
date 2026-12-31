@@ -3,3 +3,4 @@
 
 # Exclude the dashboard HTML from GitHub language statistics
 java-server/src/main/resources/index.html linguist-documentation
+*.html linguist-detectable=false
